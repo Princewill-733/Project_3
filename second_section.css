@@ -1,0 +1,99 @@
+.second-section-div {
+  background-color:rgb(238 238 238);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0px 0px 0px;
+}
+
+.best-business-services{
+  font-family: 'roboto slabs';
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0px 0px 8px 0px;
+}
+.best-business-services-para{
+  font-family: 'Roboto slab';
+  font-size: 8px;
+  font-weight: 400;
+  margin: 0px;
+  /* margin-top: 5px; */
+  text-align: center;
+  /* width: 300px; */
+}
+.best-business-services-para2{
+  font-family: 'Roboto slab';
+  font-size: 8px;
+  font-weight: 400;
+  margin: 0px;
+  text-align: center;
+  /* width: 300px; */
+}
+.three-pallete {
+  display: flex;
+  column-gap: 8px;
+  /* background-color: rgb(213, 115, 115); */
+  padding: 10px;
+}
+.pallete {
+  background-color: white;
+  border-radius: 10px;
+  height: 90px;
+  width: 85px;
+  flex: 1;
+  /* display: flex; */
+  padding: 12px;
+}
+.green-div{
+  display: inline-block;
+  background-color:rgb(166, 224, 221);
+  position: relative;
+  height: 25px;
+  width: 28px;
+  border-radius: 20%;
+}
+.side-green-div {
+  position: absolute;
+  background-color: RGB(32, 178, 170);
+  height: 25px;
+  width: 28px;
+  border-radius: 20%;
+  top: -2px;
+  left: -2px;
+  margin-bottom: 0px;
+}
+.finance-icon {
+  position:absolute ;
+  filter: brightness(2) invert(1);
+  height: 15px;
+  width: 15px;
+  top: 5px;
+  right: 7px;
+}
+.pallete-title {
+  font-family: 'Roboto slabs';
+  font-size: 10px;
+  font-weight: 700;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  color: rgb(25, 40, 65);
+
+}
+.pallete-para {
+  font-family: 'Roboto slabs';
+  font-size: 5.5px;
+  font-weight: 700;
+  margin-top: 5px;
+  /* white-space: nowrap; */
+
+}
+.learnmore {
+  font-family: 'roboto slabs';
+  font-size: 8px;
+  font-weight: 700;
+  margin: 0px;
+  color: rgb(166, 224, 221);
+}
+.view-all-services {
+  margin:15px 0px;
+}

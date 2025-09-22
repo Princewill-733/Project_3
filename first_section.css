@@ -1,0 +1,170 @@
+.whitish-grey-block {
+  background-color: rgb(250 250 250);
+  display: flex;
+  justify-content: center;
+}
+.first-section-div {
+  display: flex;
+  flex: 1fr 1fr;
+}
+.main_img_container {
+  position: relative;
+}
+.main-image {
+  width: 170px;
+  height: 230px;
+  }
+.div-img-left {
+  background-color: white;
+  position: absolute;
+  padding: 2px,2px,0px,2px;
+  top: -25px;
+  left: -20px;
+  border-radius: 4px;
+
+}
+.attached-image-left {
+  height: 80px;
+  width: 80px;
+  border-radius: 4px;
+}
+.div-img-right {
+  background-color: white;
+  position: absolute;
+  bottom: 10px;
+  left: 115px;
+  padding: 2px;
+  border-radius: 4px;
+
+}
+.attached-image-right {
+  height: 80px;
+  width: 75px;
+  border-radius: 4px;
+}
+.trophy-div{
+  position: absolute;
+  background-color: white;
+  padding: 2px;
+  bottom: 12px;
+  left:21px;
+  border-radius: 4px;
+}
+.trophy {
+  height: 12px;
+  width: 14px;
+}
+.competitive-business-div {
+  margin-left:40px;
+  display:flex;
+  flex-direction:column;
+  width: 300px;
+
+}
+.we-build {
+  font-family: 'Roboto slabs';
+  font-weight: 700;
+  font-size: 21px;
+  margin: 0px;
+  margin-bottom: 5px;
+}
+.we-build-text {
+  margin-top: 0px;
+  font-family: 'Roboto slab';
+  font-weight: 400;
+  font-size: 8px;
+
+}
+.company-values {
+ background-color: white;
+ display: flex;
+ column-gap: 10px;
+ align-items: center;
+ margin-bottom: 12px;
+ padding: 0px 0px 0px 8px;
+ border-radius: 10px;
+ 
+}
+.company-values-text p {
+ line-height: 10px;
+}
+.company-values-title {
+  font-family: 'Roboto Slab', serif;
+  font-weight: 700;
+  color: rgb(25, 40, 65);
+  font-size: 12px;
+  margin-bottom: 0px;
+}
+.company-values-para {
+  font-family: 'Roboto slab' ;
+  font-weight: 400;
+  color: rgb(25, 40, 65);
+  font-size: 8px;
+  line-height: 10px;
+  margin-top: 5px;
+}
+.green-circle { 
+  position: relative;
+  background-color: rgb(166, 224, 221);
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+}
+.inner-green {
+  position: absolute;
+  background-color: RGB(32, 178, 170);
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  top: 3.5px;
+  left: 3.5px;
+}
+  .green-circle img {
+  position: absolute;
+  height: 15px;
+  width: 15px;
+  filter: invert(1) brightness(3);
+  top: 10px;
+  left: 10px;
+}
+.chairman-section {
+  display: flex;
+  column-gap: 10px;
+  align-items:center;
+  height: 50px;
+  padding: 0px 0px 0px 4px;
+  border-radius: 8px;
+
+}
+.chairman-section-img {
+  padding: 0px;
+  margin:50px, 0px, 0px, 0px;
+  flex: 1;
+  max-width: 30px;
+}
+.chairman-section img {
+  height: 30px;
+  width:100%;
+  border-radius: 50%;
+  margin: 0px;
+}
+
+.chairman-name-div {
+ margin: -6px,0px,0px,0px;
+ flex:1;
+}
+.chairman-name {
+font-family: 'Roboto slab';
+font-weight: 700;
+color: rgb(25, 40, 65);
+font-size: 12px;
+margin: 0px;
+}
+.chairman-title {
+font-family: 'Roboto slab' ;
+font-weight: 400;
+color: rgb(25, 40, 65);
+font-size: 8px;
+margin: 0px;
+
+}
